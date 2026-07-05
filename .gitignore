@@ -1,0 +1,27 @@
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+build/
+
+# Maven (if added later)
+target/
+
+# Gradle (if added later)
+.gradle/
+build/
+
+# IDE
+*.iml
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
